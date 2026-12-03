@@ -1,0 +1,6 @@
+.env
+.venv/
+venv/
+leads.csv
+__pycache__/
+test.py
